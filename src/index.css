@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #8B0000;
+  --color-brand-orange: #FF8C00;
+  --color-brand-cream: #FFFDD0;
+  --color-brand-brown: #5C4033;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-brown antialiased;
+  }
+}
